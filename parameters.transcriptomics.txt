@@ -1,0 +1,11 @@
+# TranscriptomicsPreprocessing Plugin Parameters
+# 
+# Required:
+counts	CSV/rna_seq_counts.csv
+metadata	CSV/sample_metadata.csv
+
+# Optional:
+gene_lengths	CSV/gene_lengths.csv
+normalization	vst
+min_counts	10
+min_samples	2
