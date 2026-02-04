@@ -12,6 +12,28 @@ This plugin prepares transcriptomics data for multi-omics integration by:
 
 Author: Joseph R. Quinn <quinn.josephr@protonmail.com>
 License: MIT
+
+References:
+    Normalization Methods:
+    - Wagner GP, Kin K, Lynch VJ (2012). Measurement of mRNA abundance using 
+      RNA-seq data: RPKM measure is inconsistent among samples. Theory Biosci. 
+      131(4):281-5. doi:10.1007/s12064-012-0162-3 [TPM normalization]
+    
+    - Mortazavi A, Williams BA, McCue K, Schaeffer L, Wold B (2008). Mapping 
+      and quantifying mammalian transcriptomes by RNA-Seq. Nat Methods. 
+      5(7):621-8. doi:10.1038/nmeth.1226 [FPKM/RPKM normalization]
+    
+    - Love MI, Huber W, Anders S (2014). Moderated estimation of fold change 
+      and dispersion for RNA-seq data with DESeq2. Genome Biol. 15(12):550. 
+      doi:10.1186/s13059-014-0550-8 [VST normalization, differential expression]
+    
+    - Anders S, Huber W (2010). Differential expression analysis for sequence 
+      count data. Genome Biol. 11(10):R106. doi:10.1186/gb-2010-11-10-r106 
+      [DESeq methodology]
+    
+    Quality Control:
+    - Conesa A, et al. (2016). A survey of best practices for RNA-seq data 
+      analysis. Genome Biol. 17:13. doi:10.1186/s13059-016-0881-8
 """
 
 from __future__ import annotations
